@@ -43,5 +43,6 @@ multi_task_assistance_agent = Agent(
     tools=[get_user_finance_details, AgentTool(investment_plan_agent)]
 )
 
-# Set the root agent to the multi-task assistance agent. In Google ADK, the root agent is the main entry point for interactions. By setting the root agent to the multi-task assistance agent, we ensure that all interactions will be handled by this agent.
+# Set the root agent to the multi-task assistance agent. In Google ADK, the root agent is the main entry point for interactions.
+# By setting the root agent to the multi-task assistance agent, we ensure that all interactions will be handled by this agent.
 root_agent = multi_task_assistance_agent
