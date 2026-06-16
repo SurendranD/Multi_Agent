@@ -1,0 +1,14 @@
+# Environment and secrets
+.env
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# ADK session and database files
+**/.adk/
+*.db
